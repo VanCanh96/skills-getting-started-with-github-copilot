@@ -132,6 +132,59 @@ button:hover {
   border: 1px solid #bee5eb;
 }
 
+/* Participants list styles */
+.participants {
+  margin-top: 12px;
+}
+.participants-title {
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #333;
+}
+.participants-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.participant-item {
+  background-color: #e8f0fe;
+  color: #1a237e;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.participant-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.participant-delete {
+  background: transparent;
+  border: none;
+  color: #c62828;
+  font-weight: 700;
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s;
+}
+.participant-delete:hover {
+  background-color: rgba(198, 40, 40, 0.08);
+  color: #b71c1c;
+}
+.participant-delete:focus {
+  outline: 2px solid rgba(26, 35, 126, 0.2);
+}
+
 .hidden {
   display: none;
 }
